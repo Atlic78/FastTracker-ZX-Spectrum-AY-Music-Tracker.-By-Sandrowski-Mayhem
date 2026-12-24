@@ -1,0 +1,18 @@
+ZX0 v2.2: Optimal data compressor by Einar Saukas
+[...............................................]
+File compressed from 6073 to 4245 bytes! (delta 2)
+ZX0 v2.2: Optimal data compressor by Einar Saukas
+[...............................................]
+File compressed from 8849 to 7202 bytes! (delta 3)
+ZX0 v2.2: Optimal data compressor by Einar Saukas
+[...............................................]
+File compressed from 15184 to 13629 bytes! (delta 3)
+ZX0 v2.2: Optimal data compressor by Einar Saukas
+[...............................................]
+File compressed from 14018 to 6337 bytes! (delta 3)
+ZX0 v2.2: Optimal data compressor by Einar Saukas
+[...............................................]
+File compressed from 10239 to 5026 bytes! (delta 2)
+ZX0 v2.2: Optimal data compressor by Einar Saukas
+[...............................................]
+File compressed from 6912 to 3211 bytes! (delta 2)

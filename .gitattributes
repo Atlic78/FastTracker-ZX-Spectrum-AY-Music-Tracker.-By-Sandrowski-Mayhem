@@ -1,0 +1,12 @@
+# Keep original bytes untouched (ASM sources are CP866, line endings preserved)
+* -text
+
+# Tell Git which files are binary
+*.trd binary
+*.sna binary
+*.zip binary
+*.png binary
+*.pt3 binary
+*.exe binary
+*.dll binary
+*.zx0 binary

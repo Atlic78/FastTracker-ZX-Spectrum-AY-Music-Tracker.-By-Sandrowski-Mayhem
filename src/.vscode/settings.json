@@ -1,0 +1,9 @@
+{
+    "files.associations": {
+        "012!   IN_FIL.C": "cpp",
+        "034!   STP_COMP.C": "cpp",
+        "033!   STF-STR.C": "cpp",
+        "023!   EDIT_TAB.C": "cpp"
+    },
+    "cmake.configureOnOpen": false
+}

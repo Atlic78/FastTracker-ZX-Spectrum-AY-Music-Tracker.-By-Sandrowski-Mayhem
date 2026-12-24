@@ -1,0 +1,14 @@
+# Build output
+/build/
+/work.trd
+
+# Local environment (copy .env.example to .env and edit paths)
+/.env
+
+# Editor / IDE local settings
+/.vscode/settings.json
+
+# Large local-only directories (emulator, sandbox, archives)
+/sand/
+/unreal/*
+!/unreal/.gitkeep
